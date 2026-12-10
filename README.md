@@ -17,7 +17,7 @@ site; the source lives in a private repository and is not published here.
 
 ## Credits
 
-Original concept, illustration and interaction: the Lasya birthday page by Gireesh Kumar Reddy,
+Original design, illustration and interaction: the Lasya birthday page by Gireesh Kumar Reddy,
 adapted with the creator's permission.
 
 Design and code adapted by Zyberlane. Inspired by Gireesh Kumar Reddy.
