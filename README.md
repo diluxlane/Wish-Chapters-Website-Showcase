@@ -17,10 +17,8 @@ site; the source lives in a private repository and is not published here.
 
 ## Credits
 
-Original concept, illustration and interaction: the Lasya birthday page by Gireesh Kumar Reddy,
-adapted with the creator's permission.
-
-Design and code adapted by Zyberlane. Inspired by Gireesh Kumar Reddy.
+Inspired by Gireesh Kumar Reddy, whose Lasya birthday page is the original story, illustration and
+interaction this site was recreated from.
 
 Typefaces: Cherry Bomb One, Fredoka, Birthstone Bounce and Caveat, served by Google Fonts under
 the SIL Open Font License. All illustration is inline SVG drawn by the original author, and all
